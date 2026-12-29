@@ -1953,7 +1953,7 @@ window.ACTS=[
       "guide" : false,
       "id" : "treinen",
       "must" : false,
-      "name" : "Sovjettreinen in het spoorwegmuseum",
+      "name" : "Oude Sovjettreinen",
       "photo" : {
          "alt" : "Sovjetstoomlocomotief in Tashkent, in de sneeuw",
          "author" : "Toothswung",
