@@ -1,0 +1,172 @@
+/* FX kit for Uzbekistan Trip 2027. Pair with fx.js. Tokens can be overridden on :root. */
+:root {
+	--ground: #0a0e10;
+	--panel: #10161a;
+	--line: rgba(255, 255, 255, .14);
+	--ink: #eef5f6;
+	--red: #0099b5;
+	--display: "Noto Serif Georgian", "Noto Serif Uz", "Open Sans", Georgia, serif;
+	--body: "Noto Serif Georgian", "Noto Serif Uz", "Open Sans", Georgia, serif;
+	--snap: cubic-bezier(.2, .8, .2, 1);
+}
+
+:where(a, button, input, select, summary, [tabindex]):focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 3px;
+}
+
+.fx-cross { width: 1em; height: 1em; display: inline-block; vertical-align: -.125em; flex: none; }
+
+/* Chamfer: top-left and bottom-right corners cut */
+/* clip-path clips borders and outlines too, so ::after draws them as a hollow frame. */
+.chamfer { --cut: 16px; }
+.chamfer-sm { --cut: 10px; }
+.chamfer-lg { --cut: 28px; }
+.btn { --cut: 10px; }
+
+:where(.chamfer, .btn) { position: relative; }
+
+.chamfer, .btn {
+	--ring: 1px;
+	--ring-color: var(--line);
+	clip-path: polygon(var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)),
+		calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut));
+}
+
+.chamfer-line::after, .btn.ghost::after,
+.chamfer:focus-visible::after, .btn:focus-visible::after {
+	/* cut + (sqrt2 - 1) * ring keeps the diagonal as thick as the sides */
+	--k: calc(var(--cut) + var(--ring) * .4142);
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	pointer-events: none;
+	background: var(--ring-color);
+	clip-path: polygon(evenodd,
+		var(--cut) 0, 100% 0, 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, 0 100%, 0 var(--cut), var(--cut) 0,
+		var(--k) var(--ring), calc(100% - var(--ring)) var(--ring), calc(100% - var(--ring)) calc(100% - var(--k)),
+		calc(100% - var(--k)) calc(100% - var(--ring)), var(--ring) calc(100% - var(--ring)), var(--ring) var(--k), var(--k) var(--ring));
+}
+
+/* Buttons */
+.btn {
+	--sweep: #fff;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: .6em;
+	min-width: 44px;
+	min-height: 48px;
+	padding: .7em 1.5em;
+	border: 0;
+	background: var(--red);
+	color: #fff;
+	font: 600 .9375rem/1.2 var(--body);
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+	isolation: isolate;
+	touch-action: manipulation;
+}
+.btn::before {
+	content: ""; position: absolute; inset: 0;
+	z-index: -1;
+	background: var(--sweep);
+	transform: translateX(-101%);
+	transition: transform .24s var(--snap);
+}
+.btn.ghost { --sweep: var(--red); --ring-color: rgba(255, 255, 255, .38); background: transparent; color: var(--ink); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: .35; pointer-events: none; }
+@media (hover: hover) {
+	.btn:hover { color: var(--ground); }
+	.btn.ghost:hover { color: #fff; --ring-color: var(--red); }
+	.btn:hover::before { transform: none; }
+}
+.chamfer:focus-visible, .btn:focus-visible, .btn.ghost:focus-visible { --ring: 3px; --ring-color: #fff; outline: none; }
+.btn:not(.ghost):hover:focus-visible { --ring-color: var(--red); }
+
+/* Split-flap */
+.fx-flap { display: inline-flex; flex-wrap: wrap; gap: 2px; max-width: 100%; vertical-align: middle; font-variant-numeric: tabular-nums; }
+.fx-cell {
+	position: relative;
+	width: var(--flap-w, .86em);
+	height: 1.4em;
+	background: var(--ground);
+	line-height: 1.4em;
+	text-align: center;
+	user-select: none;
+}
+.fx-cell > i { position: absolute; inset: 0; overflow: hidden; font-style: normal; background: #18242b; white-space: pre; }
+.fx-cell > i > b { display: block; font: inherit; font-size: .84em; line-height: calc(1.4 / .84); }
+.fx-cell > i:nth-child(odd) { clip-path: inset(0 0 50% 0); }
+.fx-cell > i:nth-child(even) { clip-path: inset(calc(50% + 1px) 0 0 0); background: #131c21; }
+
+.fx-num { display: inline-block; font-variant-numeric: tabular-nums; }
+
+/* Progress */
+.fx-progress {
+	position: fixed; inset: 0 0 auto; z-index: 50; height: 2px;
+	background: var(--red); transform: scaleX(0); transform-origin: 0 50%; pointer-events: none;
+}
+
+/* Tilt */
+.fx-tilt { overflow: hidden; }
+.fx-tilt, .fx-tilt img { transition: transform .22s ease-out; }
+
+/* Elevation */
+.fx-elev { display: block; width: 100%; height: 240px; touch-action: pan-y; cursor: crosshair; font: 500 12px/1 var(--body); }
+.fx-elev text { fill: var(--ink); font-variant-numeric: tabular-nums; }
+.fx-elev .dim { fill: #97a8ae; }
+.fx-elev .rule { stroke: var(--line); }
+.fx-elev .ridge { fill: none; stroke: var(--red); stroke-width: 2; stroke-linejoin: round; }
+.fx-elev stop { stop-color: var(--red); }
+.fx-elev .guide { stroke: rgba(255, 255, 255, .55); }
+.fx-elev .mark { fill: #fff; }
+.fx-elev .read { font-weight: 600; font-size: 14px; white-space: pre; }
+.fx-elev .read .dim { font-weight: 500; }
+
+/* Marquee */
+.fx-marquee, .fx-mq-group { display: flex; align-items: center; gap: var(--mq-gap, .35em); white-space: nowrap; }
+.fx-marquee { overflow: hidden; min-width: 0; max-width: 100%; }
+.fx-marquee > *, .fx-mq-group, .fx-mq-group > * { flex: none; }
+.fx-mq-track { display: flex; width: max-content; will-change: transform; backface-visibility: hidden; }
+.fx-mq-group { padding-right: var(--mq-gap, .35em); }
+
+/* Lightbox */
+html.fx-lock { overflow: hidden; scrollbar-gutter: stable; }
+.fx-box {
+	width: 100%; height: 100%; max-width: none; max-height: none; padding: 0; border: 0; overflow: hidden;
+	background: var(--ground); color: var(--ink); font: 400 .9375rem/1.45 var(--body);
+}
+.fx-box[open] { display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr); animation: fx-in .18s; }
+@keyframes fx-in { from { opacity: 0; } }
+.fx-bar, .fx-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px clamp(12px, 3vw, 32px); }
+.fx-bar { border-bottom: 1px solid var(--line); }
+.fx-foot { border-top: 1px solid var(--line); }
+.fx-track { display: flex; overflow: auto hidden; scroll-snap-type: x mandatory; overscroll-behavior: contain; scrollbar-width: none; }
+.fx-slide {
+	flex: 0 0 100%; min-width: 0; box-sizing: border-box; padding: clamp(8px, 2vw, 28px);
+	display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center;
+	scroll-snap-align: center; scroll-snap-stop: always;
+}
+.fx-slide img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.fx-foot > :first-child { min-height: 5.6em; align-content: center; overflow-wrap: anywhere; min-width: 0; }
+.fx-foot p { margin: 0; max-width: 70ch; }
+.fx-foot .credit { color: #97a8ae; font-size: .8125rem; }
+.fx-foot a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; color: var(--ink); }
+.fx-nav { display: flex; gap: 8px; }
+.fx-box .btn { width: 48px; padding: 0; }
+.fx-box .btn svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+@media (prefers-reduced-motion: reduce) {
+	.btn::before, .fx-tilt, .fx-tilt img { transition: none; }
+	.fx-box[open] { animation: none; }
+	.btn:active { transform: none; }
+}
+@media (forced-colors: active) {
+	.btn { border: 1px solid ButtonText; }
+	.btn:focus-visible, .chamfer:focus-visible { outline: 3px solid Highlight; outline-offset: -3px; }
+}
+

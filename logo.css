@@ -1,0 +1,26 @@
+/* Logo: --c kapitaal naam, --r kapitaal onderregel, --g tussenruimte, --s balk, --t tussen balken.
+   De vlag is precies zo hoog als beide regels samen; de naam is 9,49 x zijn kapitaal breed. */
+.top .logo{--c:20px;--r:12px;--g:6px;--s:3px;--t:3px;gap:13px}
+.top .logo .vlag{width:calc((var(--c) + var(--g) + var(--r))*2);height:calc(var(--c) + var(--g) + var(--r));flex:none;display:block}
+.top .logo .uz{display:flex;flex-direction:column;gap:var(--g);margin:0;flex:none;fill:#f5efe9}
+.top .logo .uz svg{display:block;width:auto;flex:none;overflow:visible}
+.top .logo .naam{height:var(--c)}
+.top .logo .regel{display:flex;justify-content:space-between;align-items:flex-end;height:var(--r)}
+.top .logo .regel svg{height:var(--r)}
+.top .logo .lijn{display:flex;align-items:flex-end;gap:var(--t);height:100%}
+.top .logo .lijn l-o{display:block;flex:none;width:var(--s);height:100%;background:#0099b5;transform-origin:0 100%;transform:scaleY(var(--h));animation:uzlijn 4.2s calc(var(--i)*-.38s) ease-in-out infinite}
+.top .logo .lijn .gr{background:#1eb53a}
+@keyframes uzlijn{0%,100%{transform:scaleY(var(--h))}50%{transform:scaleY(calc(var(--h)*.72))}}
+.top .logo .klank .lijn l-o{animation:none;transform:scaleY(var(--m,.12))}
+@media(min-width:1081px) and (max-width:1480px){.top .logo{--c:17px;--r:10px;--g:5px;--s:2px;gap:12px}}
+@media(min-width:1081px) and (max-width:1120px){.top .logo{--c:16px;--t:2px;gap:11px}}
+/* telefoon: onderregel naar verhouding groter, minder balken */
+@media(max-width:620px){.top .logo{--c:11px;--r:8px;--g:4px;--s:2px;--t:2px;gap:8px}
+.top .logo .lijn l-o:nth-child(n+10){display:none}}
+@media(min-width:400px) and (max-width:417px){.top .logo{--c:12px;--r:9px}}
+@media(min-width:418px) and (max-width:620px){.top .logo{--c:13px;--r:10px}}
+@media(max-width:389px){.top .logo{--c:10px;--g:3px;gap:7px}}
+@media(max-width:371px){.top .logo{--c:9px;--r:7px}.top .logo .lijn l-o:nth-child(n+9){display:none}}
+@media(max-width:355px){.top .logo{--c:8px;--r:6px;gap:6px}.top .logo .vlag{width:30px;height:15px}.top .logo .lijn l-o:first-child{display:none}}
+@media(max-width:335px){.top .logo{--c:7px;gap:5px}.top .logo .vlag{width:24px;height:12px}.top .logo .lijn l-o:nth-child(-n+2){display:none}}
+@media(prefers-reduced-motion:reduce){.top .logo .lijn l-o{animation:none}}

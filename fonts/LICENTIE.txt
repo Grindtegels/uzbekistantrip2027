@@ -1,0 +1,7 @@
+Lettertypen op deze site, overgenomen van Google Fonts:
+
+Open Sans - Copyright The Open Sans Project Authors (https://github.com/googlefonts/opensans)
+Noto Serif Georgian - Copyright The Noto Project Authors (https://github.com/notofonts/georgian)
+
+Licentie: SIL Open Font License, Version 1.1
+https://openfontlicense.org
