@@ -911,7 +911,7 @@ window.STAYS=[
       "reviews" : 324,
       "score" : 9.1,
       "stop" : "tashkent1",
-      "totalEurPerNight" : 160,
+      "totalEurPerNight" : 159,
       "type" : "Aparthotel",
       "url" : "https://www.booking.com/hotel/uz/city-view-apartment.en-gb.html",
       "why" : "Oude stad, 650 meter van Chorsu-bazaar"
@@ -995,7 +995,7 @@ window.STAYS=[
       "reviews" : 348,
       "score" : 9.1,
       "stop" : "bukhara",
-      "totalEurPerNight" : 74,
+      "totalEurPerNight" : 75,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/uz/boulevard-bukhara.en-gb.html",
       "why" : "Binnenplaats, 600 meter van Lyabi-Hauz"
@@ -1016,7 +1016,7 @@ window.STAYS=[
       "reviews" : 776,
       "score" : 9.6,
       "stop" : "bukhara",
-      "totalEurPerNight" : 169,
+      "totalEurPerNight" : 170,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/uz/oasis-boutique.en-gb.html",
       "why" : "Veel goede reviews, 400 meter van Lyabi-Hauz"
@@ -1038,7 +1038,7 @@ window.STAYS=[
       "reviews" : 118,
       "score" : 8.8,
       "stop" : "aydarkul",
-      "totalEurPerNight" : 132,
+      "totalEurPerNight" : 133,
       "type" : "Yurtkamp",
       "url" : "https://www.booking.com/hotel/uz/ruslan-offer-tent-in-desert-amp-aydarlake.en-gb.html",
       "why" : "Yurts in de woestijn met kampvuur"
@@ -1060,7 +1060,7 @@ window.STAYS=[
       "reviews" : 148,
       "score" : 8.6,
       "stop" : "aydarkul",
-      "totalEurPerNight" : 151,
+      "totalEurPerNight" : 155,
       "type" : "Yurtkamp",
       "url" : "https://www.booking.com/hotel/uz/kyzylkum-safari-yurt-camp-nurota.en-gb.html",
       "why" : "Eigen strand en restaurant"
@@ -1144,7 +1144,7 @@ window.STAYS=[
       "reviews" : 134,
       "score" : 9.1,
       "stop" : "airport",
-      "totalEurPerNight" : 192,
+      "totalEurPerNight" : 210,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/uz/noor-by-byond.en-gb.html",
       "why" : "3 km van de luchthaven"
