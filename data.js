@@ -974,7 +974,7 @@ window.STAYS=[
       "reviews" : 776,
       "score" : 9.6,
       "stop" : "bukhara",
-      "totalEurPerNight" : 170,
+      "totalEurPerNight" : 208,
       "type" : "Hotel",
       "url" : "https://www.booking.com/hotel/uz/oasis-boutique.en-gb.html",
       "why" : "Veel goede reviews, 400 meter van Lyabi-Hauz"
@@ -1087,25 +1087,26 @@ window.STAYS=[
       "why" : "Bij de luchthaven, kamers met balkon"
    },
    {
-      "adres" : "Ferghana yuli 540, Tashkent",
+      "adres" : "Tirsakobod 22, Tashkent",
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
       "checked" : "2026-12-30",
-      "lat" : 41.2651445512375,
-      "lng" : 69.3147562997534,
-      "name" : "Noor Hotel by Byond",
+      "lat" : 41.2482610515808,
+      "lng" : 69.2037988052826,
+      "name" : "Muxlis Hotel",
       "parking" : true,
       "pick" : "alt",
+      "place" : null,
       "priceBasis" : "live",
       "priceDate" : "2027-04-21",
-      "q" : "Noor Hotel by Byond, Tashkent",
-      "reviews" : 134,
+      "q" : "Muxlis Hotel, Tashkent",
+      "reviews" : 67,
       "score" : 9.1,
       "stop" : "airport",
-      "totalEurPerNight" : 210,
+      "totalEurPerNight" : 96,
       "type" : "Hotel",
-      "url" : "https://www.booking.com/hotel/uz/noor-by-byond.en-gb.html",
-      "why" : "3 km van de luchthaven"
+      "url" : "https://www.booking.com/hotel/uz/muxlis-tashkent.en-gb.html",
+      "why" : "9 km van de luchthaven, met ontbijt"
    }
 ]
 ;
@@ -2180,5 +2181,5 @@ window.ADVICE={
    ]
 }
 ;
-window.DIMS={"act-bier.jpg":[900,600],"act-demonenvallei.jpg":[900,600],"act-folklore.jpg":[900,600],"act-foodtour.jpg":[900,600],"act-kabelbaan.jpg":[900,600],"act-kameel.jpg":[900,600],"act-karting.jpg":[900,600],"act-keramiek.jpg":[900,600],"act-kleine-chimgan.jpg":[900,600],"act-kopkari.jpg":[900,600],"act-mes-smeden.jpg":[900,600],"act-paardrijden.jpg":[900,600],"act-paintball.jpg":[900,600],"act-papiermolen.jpg":[900,600],"act-plov-kookles.jpg":[900,600],"act-quad.jpg":[900,600],"act-registan-lichtshow.jpg":[900,600],"act-sovjet.jpg":[900,600],"act-treinen.jpg":[900,600],"act-woestijnsafari.jpg":[900,600],"act-zonneoven.jpg":[900,600],"amirsoy-1.jpg":[1280,853],"amirsoy-2.jpg":[1280,758],"amirsoy-3.jpg":[1280,853],"ark-1.jpg":[1280,853],"ark-2.jpg":[1280,853],"ark-3.jpg":[1280,854],"aydarkulmeer-1.jpg":[1280,719],"aydarkulmeer-2.jpg":[1280,719],"aydarkulmeer-3.jpg":[1280,719],"bibikhanym-1.jpg":[1280,870],"bibikhanym-2.jpg":[1280,949],"bibikhanym-3.jpg":[1280,722],"car-dmax.jpg":[900,675],"car-equinox.jpg":[900,562],"car-lc200.jpg":[900,437],"car-lc300.jpg":[900,619],"car-prado-j120.jpg":[900,578],"car-sportage.jpg":[900,587],"car-trailblazer.jpg":[900,615],"car-tucson.jpg":[900,500],"charvak-1.jpg":[1280,853],"charvak-2.jpg":[1280,881],"charvak-3.jpg":[1280,960],"chorsu-1.jpg":[1280,853],"chorsu-2.jpg":[1280,850],"chorsu-3.jpg":[1280,853],"deel.jpg":[1200,630],"kaart-relief.jpg":[3133,2059],"kalon-1.jpg":[1280,853],"kalon-2.jpg":[1280,668],"kalon-3.jpg":[1280,849],"khastimom-1.jpg":[1280,853],"khastimom-2.jpg":[1280,892],"khastimom-3.jpg":[1280,753],"labihauz-1.jpg":[1280,854],"labihauz-2.jpg":[1280,960],"labihauz-3.jpg":[1280,577],"metro-1.jpg":[1280,853],"metro-2.jpg":[1280,853],"metro-3.jpg":[1280,853],"nurata-1.jpg":[1280,853],"nurata-2.jpg":[1280,853],"nurata-3.jpg":[1280,853],"pas-1.jpg":[1280,852],"pas-2.jpg":[1280,960],"pas-3.jpg":[1280,744],"rabatimalik-1.jpg":[1280,792],"rabatimalik-2.jpg":[1280,750],"registan-1.jpg":[1280,853],"registan-2.jpg":[1280,853],"registan-3.jpg":[1280,785],"sarmishsay-1.jpg":[1280,853],"sarmishsay-2.jpg":[1280,853],"sarmishsay-3.jpg":[1280,853],"shahizinda-1.jpg":[1280,846],"shahizinda-2.jpg":[1280,811],"shahizinda-3.jpg":[1280,853],"shahrisabz-1.jpg":[1280,960],"shahrisabz-2.jpg":[1280,960],"shahrisabz-3.jpg":[1280,649],"stay-airport-2.jpg":[1280,854],"stay-airport.jpg":[1280,853],"stay-aydarkul-2.jpg":[1280,853],"stay-aydarkul.jpg":[1280,853],"stay-bukhara-2.jpg":[1280,853],"stay-bukhara.jpg":[1280,809],"stay-samarkand-2.jpg":[1280,960],"stay-samarkand.jpg":[1280,853],"stay-tashkent1-2.jpg":[1280,854],"stay-tashkent1.jpg":[1280,853],"stay-tashkent2-2.jpg":[1280,960],"stay-tashkent2.jpg":[1280,854]};
+window.DIMS={"act-demonenvallei.jpg":[900,600],"act-folklore.jpg":[900,600],"act-foodtour.jpg":[900,600],"act-kameel.jpg":[900,600],"act-keramiek.jpg":[900,600],"act-kleine-chimgan.jpg":[900,600],"act-kopkari.jpg":[900,600],"act-mes-smeden.jpg":[900,600],"act-paardrijden.jpg":[900,600],"act-papiermolen.jpg":[900,600],"act-plov-kookles.jpg":[900,600],"act-quad.jpg":[900,600],"act-registan-lichtshow.jpg":[900,600],"act-treinen.jpg":[900,600],"act-woestijnsafari.jpg":[900,600],"act-zonneoven.jpg":[900,600],"amirsoy-1.jpg":[1280,853],"amirsoy-2.jpg":[1280,758],"amirsoy-3.jpg":[1280,853],"ark-1.jpg":[1280,853],"ark-2.jpg":[1280,853],"ark-3.jpg":[1280,854],"aydarkulmeer-1.jpg":[1280,719],"aydarkulmeer-2.jpg":[1280,719],"aydarkulmeer-3.jpg":[1280,719],"bibikhanym-1.jpg":[1280,870],"bibikhanym-2.jpg":[1280,949],"bibikhanym-3.jpg":[1280,722],"car-dmax.jpg":[900,675],"car-equinox.jpg":[900,562],"car-lc200.jpg":[900,437],"car-lc300.jpg":[900,619],"car-prado-j120.jpg":[900,578],"car-sportage.jpg":[900,587],"car-trailblazer.jpg":[900,615],"car-tucson.jpg":[900,500],"charvak-1.jpg":[1280,853],"charvak-2.jpg":[1280,881],"charvak-3.jpg":[1280,960],"chorsu-1.jpg":[1280,853],"chorsu-2.jpg":[1280,850],"chorsu-3.jpg":[1280,853],"deel.jpg":[1200,630],"kaart-relief.jpg":[3133,2059],"kalon-1.jpg":[1280,853],"kalon-2.jpg":[1280,668],"kalon-3.jpg":[1280,849],"khastimom-1.jpg":[1280,853],"khastimom-2.jpg":[1280,892],"khastimom-3.jpg":[1280,753],"labihauz-1.jpg":[1280,854],"labihauz-2.jpg":[1280,960],"labihauz-3.jpg":[1280,577],"metro-1.jpg":[1280,853],"metro-2.jpg":[1280,853],"metro-3.jpg":[1280,853],"nurata-1.jpg":[1280,853],"nurata-2.jpg":[1280,853],"nurata-3.jpg":[1280,853],"pas-1.jpg":[1280,852],"pas-2.jpg":[1280,960],"pas-3.jpg":[1280,744],"rabatimalik-1.jpg":[1280,792],"rabatimalik-2.jpg":[1280,750],"registan-1.jpg":[1280,853],"registan-2.jpg":[1280,853],"registan-3.jpg":[1280,785],"sarmishsay-1.jpg":[1280,853],"sarmishsay-2.jpg":[1280,853],"sarmishsay-3.jpg":[1280,853],"shahizinda-1.jpg":[1280,846],"shahizinda-2.jpg":[1280,811],"shahizinda-3.jpg":[1280,853],"shahrisabz-1.jpg":[1280,960],"shahrisabz-2.jpg":[1280,960],"shahrisabz-3.jpg":[1280,649],"stay-airport-2.jpg":[1280,854],"stay-airport.jpg":[1280,853],"stay-aydarkul-2.jpg":[1280,853],"stay-aydarkul.jpg":[1280,853],"stay-bukhara-2.jpg":[1280,853],"stay-bukhara.jpg":[1280,809],"stay-samarkand-2.jpg":[1280,960],"stay-samarkand.jpg":[1280,853],"stay-tashkent1-2.jpg":[1280,854],"stay-tashkent1.jpg":[1280,853],"stay-tashkent2-2.jpg":[1280,960],"stay-tashkent2.jpg":[1280,854]};
 window.THUMBS=1;

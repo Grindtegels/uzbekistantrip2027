@@ -21,6 +21,6 @@ const T = {
     ['Verzorgde rondreis','Advantour, 5 nachten met eigen kamer, treinen en gidsen',1458,'https://www.advantour.com/uzbekistan/tours/uzbekistan-tour-5.htm']
   ],
   airports:{DUS:['Düsseldorf',45],FRA:['Frankfurt',80],BRU:['Brussel',20],AMS:['Amsterdam',25]},
-  // Tot op de resultatenpagina van Google Flights gecontroleerd op 29-12-2026.
-  checked:{'DUS|2027-04-14|2027-04-21|d':{fare:583,by:'Turkish Airlines, overstap in Istanbul',out:'10:25 – 22:55',back:'15:10 – 22:05'}}
+  // Tot op de resultatenpagina van Google Flights gecontroleerd op 30-12-2026.
+  checked:{'DUS|2027-04-14|2027-04-21|d':{fare:570,by:'Turkish Airlines, overstap in Istanbul',out:'10:25 – 22:55',back:'15:10 – 22:05'}}
 };
