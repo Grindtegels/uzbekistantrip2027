@@ -3,4 +3,4 @@
 .top .logo .wm{width:268px;fill:#f5efe9;overflow:visible}
 @media(min-width:1081px) and (max-width:1480px){.top .logo .wm{width:208px}}
 @media(min-width:1081px) and (max-width:1120px){.top .logo .wm{width:190px}}
-@media(max-width:620px){.top .logo .wm.klein{width:clamp(56px,100vw - 257px,112px)}.top .logo .vlag{width:28px}}
+@media(max-width:620px){.top .logo .wm.klein{width:clamp(56px,100vw - 270px,112px)}.top .logo .vlag{width:28px}}

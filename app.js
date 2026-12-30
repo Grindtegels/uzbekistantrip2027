@@ -180,7 +180,7 @@ $('cars').onchange = (e) => { S.auto = e.target.value; costs(); save(); };
 
 /* ---- doen ---- */
 const acts = ACTS;
-$("acts").innerHTML = acts.map((a) => `<label class="act"><input type="checkbox" id="act-${esc(a.id)}" value="${esc(a.id)}" ${S.acts.includes(a.id) ? "checked" : ""}>${a.photo && a.photo.file ? img(a.photo, '', 0, 'act') : ""}<div class="in"><b>${esc(a.name)}</b><span class="note">${esc(a.stop)}</span><div class="r">${!a.price ? "<strong><small>Ter plaatse</small></strong>" : ""}${a.price ? `<strong>${a.approx ? "ca. " : ""}${eur(a.price)}<small> ${esc(a.priceUnit)}</small></strong>` : ""}${a.rating ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">★ ${String(a.rating).replace(".", ",")}${a.reviews ? ` (${(+a.reviews).toLocaleString("nl-NL")})` : ""}</a>` : ""}</div></div></label>`).join("");
+$("acts").innerHTML = acts.map((a) => `<label class="act"><input type="checkbox" id="act-${esc(a.id)}" value="${esc(a.id)}" ${S.acts.includes(a.id) ? "checked" : ""}>${a.photo && a.photo.file ? img(a.photo, '', 0, 'act') : ""}<div class="in"><b>${esc(a.name)}</b><span class="note">${esc(a.stop)}</span><div class="r">${!a.price ? "<strong><small>" + (a.price === 0 ? "Gratis" : "Ter plaatse") + "</small></strong>" : ""}${a.price ? `<strong>${a.approx ? "ca. " : ""}${eur(a.price)}<small> ${esc(a.priceUnit)}</small></strong>` : ""}${a.rating ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">★ ${String(a.rating).replace(".", ",")}${a.reviews ? ` (${(+a.reviews).toLocaleString("nl-NL")})` : ""}</a>` : ""}</div></div></label>`).join("");
 $('acts').onchange = (e) => { S.acts = e.target.checked ? [...S.acts, e.target.value] : S.acts.filter((x) => x !== e.target.value); costs(); save(); };
 
 /* ---- kosten ---- */
