@@ -896,48 +896,6 @@ window.PHOTOS=[
 ;
 window.STAYS=[
    {
-      "adres" : "Zarqaynar ko'chasi, Tashkent",
-      "bedrooms" : "3 eigen studio's, elk met eigen badkamer",
-      "breakfast" : false,
-      "checked" : "2026-12-30",
-      "lat" : 41.3227204512597,
-      "lng" : 69.2409025760573,
-      "name" : "Tashkent City View Apartments",
-      "parking" : true,
-      "pick" : "top",
-      "priceBasis" : "live",
-      "priceDate" : "2027-04-14",
-      "q" : "Tashkent City View Apartments, Zarqaynar, Tashkent",
-      "reviews" : 324,
-      "score" : 9.1,
-      "stop" : "tashkent1",
-      "totalEurPerNight" : 159,
-      "type" : "Aparthotel",
-      "url" : "https://www.booking.com/hotel/uz/city-view-apartment.en-gb.html",
-      "why" : "Oude stad, 650 meter van Chorsu-bazaar"
-   },
-   {
-      "adres" : "4 Samarqand Darvoza ko'chasi, Tashkent",
-      "bedrooms" : "Heel appartement met 3 slaapkamers",
-      "breakfast" : false,
-      "checked" : "2026-12-30",
-      "lat" : 41.320100603143,
-      "lng" : 69.237318131799,
-      "name" : "Spacious Apartment in Central Touristic Location",
-      "parking" : true,
-      "pick" : "alt",
-      "priceBasis" : "live",
-      "priceDate" : "2027-04-14",
-      "q" : "4 Samarqand Darvoza ko'chasi, Tashkent",
-      "reviews" : 81,
-      "score" : 9,
-      "stop" : "tashkent1",
-      "totalEurPerNight" : 85,
-      "type" : "Appartement",
-      "url" : "https://www.booking.com/hotel/uz/spacious-apartment-in-central-touristic-location.en-gb.html",
-      "why" : "Heel appartement vlak bij Chorsu-bazaar"
-   },
-   {
       "adres" : "Gallaobod Ko'chasi Maxmudjanova 22, Samarkand",
       "bedrooms" : "3 eigen kamers, elk met eigen badkamer",
       "breakfast" : true,
@@ -946,7 +904,7 @@ window.STAYS=[
       "lng" : 66.9751689866974,
       "name" : "Tilyakori Hotel",
       "parking" : true,
-      "pick" : "top",
+      "pick" : "alt",
       "priceBasis" : "live",
       "priceDate" : "2027-04-15",
       "q" : "Tilyakori Hotel, Samarkand",
@@ -967,7 +925,7 @@ window.STAYS=[
       "lng" : 66.974422934923,
       "name" : "Appartement tegenover Registan",
       "parking" : true,
-      "pick" : "alt",
+      "pick" : "top",
       "priceBasis" : "live",
       "priceDate" : "2027-04-15",
       "q" : "Registon ko'chasi, Samarkand",
@@ -1211,6 +1169,7 @@ window.CARS=[
       "termsUrl" : "https://rentcar.uz/ru/offer",
       "unlimitedKm" : false,
       "url" : "https://rentcar.uz/ru/car/85",
+      "use" : 15,
       "year" : 2008
    },
    {
@@ -1435,6 +1394,7 @@ window.CARS=[
       "termsUrl" : "https://www.localrent.com/en/uzbekistan/terms/",
       "unlimitedKm" : true,
       "url" : "https://www.localrent.com/en/uzbekistan/tashkent/?car_id=162363&pickup_date=2027-04-15T09:00&dropoff_date=2027-04-21T09:00&pickup_city_id=91491&dropoff_city_id=91491&pickup_place_id=41460&dropoff_place_id=41460",
+      "use" : 14,
       "year" : 2023
    },
    {
@@ -1555,6 +1515,7 @@ window.CARS=[
       "termsUrl" : "https://rentcar.uz/ru/offer",
       "unlimitedKm" : false,
       "url" : "https://rentcar.uz/ru/car/193",
+      "use" : 15,
       "year" : 2016
    },
    {
@@ -1616,6 +1577,7 @@ window.CARS=[
       "termsUrl" : "https://rentcar.uz/ru/offer",
       "unlimitedKm" : false,
       "url" : "https://rentcar.uz/ru/car/129",
+      "use" : 20,
       "year" : 2022
    }
 ]

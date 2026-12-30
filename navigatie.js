@@ -20,7 +20,7 @@ const stay = (b) => {
   return {n:s.name, a:s.adres || T.bedName[b], q:s.q || `${s.lat},${s.lng}`, bed:true};
 };
 const spot = (id) => { const [q, a] = SPOT[id]; return {n:T.names[id], a:a || q, q}; };
-const legs = [{h:'Aankomst', t:'Naar de accommodatie', date:S.dep, p:[stay('tashkent1')]},
+const legs = [{h:'Aankomst', t:'Naar de accommodatie', date:S.dep, p:[stay('tashkent2')]},
   ...T.variants[full].map((k, i) => { const d = T.days[k]; return {h:`Dag ${i + 1}`, t:d.t, date:add(S.dep, i + 1), walk:!d.h, p:[...d.stops.map(spot), stay(d.bed)]}; }),
   {h:'Vertrek', t:'Naar de luchthaven', date:S.ret, p:[spot('tas')]}];
 const maps = (l) => { const p = l.p.map((x) => encodeURIComponent(x.q)), w = p.slice(0, -1); return `https://www.google.com/maps/dir/?api=1&travelmode=${l.walk ? 'walking' : 'driving'}&destination=${p[p.length - 1]}${w.length ? '&waypoints=' + w.join('%7C') : ''}`; };

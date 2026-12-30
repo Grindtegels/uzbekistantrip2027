@@ -110,7 +110,7 @@ $('board').onclick = (e) => { const r = e.target.closest('.fr'); if (!r || e.tar
 /* ---- route ---- */
 const full = () => Math.min(7, Math.max(5, len() - 1));
 const plan = () => T.variants[full()].map((k, i) => ({k, ...T.days[k], date:add(S.dep, i + 1)}));
-const nights = () => { const p = plan(); return [{bed:'tashkent1', date:S.dep}, ...p.map((d) => ({bed:d.bed, date:d.date}))]; };
+const nights = () => { const p = plan(); return [{bed:'tashkent2', date:S.dep}, ...p.map((d) => ({bed:d.bed, date:d.date}))]; };
 const hm = (h) => { const m = Math.round(h * 60 / 5) * 5; return `${Math.floor(m / 60)} u ${String(m % 60).padStart(2, '0')}`; };
 /* Kaartfoto's: [schermbreedte tot, breedte in vw, beeldverhouding van het vak]; sizes rekent mee dat object-fit:cover de foto breder tekent dan het vak. */
 const BOX = {stay:[[677, 92, 4 / 3], [1026, 46, 4 / 3], [1376, 31, 4 / 3], [1725, 23, 4 / 3], [0, 19, 4 / 3]], car:[[559, 92, 1.5], [1079, 46, 1.5], [2099, 23, 1.5], [0, 12, 1.5]], act:[[699, 46, 1], [1199, 23, 1], [0, 11.5, .8]]};
@@ -171,6 +171,7 @@ const cars = CARS.filter((c) => c.eurPerDay);
 const car = () => cars.find((c) => c.model === S.auto) || cars.find((c) => c.recommended) || cars[0];
 const carDays = () => full() + (S.d ? 0 : 1);
 const carExtra = (c) => (c.eurTotalAllIn || c.eurTotal) - c.eurPerDay * c.days;
+const dorst = () => S.use && S.use !== 10 ? S.use : car().use || 10;
 const carCost = (c) => c.eurPerDay * carDays() + Math.max(0, carExtra(c));
 function autos() {
   $("cars").innerHTML = [...cars].sort((a, b) => carCost(a) - carCost(b)).map((c, i) => `<label class="car"><input type="radio" name="car" id="car${i}" value="${esc(c.model)}" ${c === car() ? "checked" : ""}>${c.photo ? img(c.photo, '', 0, 'car') : ""}<div><b>${esc(c.model || c.exampleCar)}</b><span class="note">${esc([c.year, c.company].filter(Boolean).join(", "))}</span><a href="${esc(c.url)}" target="_blank" rel="noopener">Bekijk</a></div><div class="p">${eur(carCost(c))}<small>${eur(c.eurPerDay)} per dag</small></div></label>`).join("");
@@ -190,7 +191,7 @@ function costs() {
   const L = [
     ['Vluchten', f.v * 3, f.note], ['Accommodaties', bed, `${ns.length} nachten`],
     ['Auto', carCost(car()), `${car().model}, ${carDays()} dagen`],
-    ['Benzine', km / 100 * S.use * S.fuel, `${Math.round(km)} km`],
+    ['Benzine', km / 100 * dorst() * S.fuel, `${Math.round(km)} km`],
     ['Activiteiten', act.reduce((s, a) => s + a.price * (/groep/.test(a.priceUnit) ? 1 : 3), 0), ""]
   ];
   const tot = L.reduce((s, x) => s + x[1], 0), O = (i) => 1 - i * .095;

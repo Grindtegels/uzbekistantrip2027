@@ -119,13 +119,13 @@ window.MAP = (() => {
       b.onpointerenter = b.onfocus = () => { b.classList.add('hot'); pins.forEach((p) => { if (p.el === b) p.b = 0; }); kick(); }; b.onpointerleave = b.onblur = () => { b.classList.remove('hot'); pins.forEach((p) => { if (p.el === b) p.b = 0; }); kick(); };
       const [x, z] = xz([p.lng, p.lat]); lab.append(b); pins.push({id, i, stay, name, el:b, v:new T3.Vector3(x, high(x, z) + .01, z)});
     };
-    if (days.length) pin('tashkent1', 0, true);
+    if (days.length) pin('tashkent2', 0, true);
     days.forEach((d, i) => { d.stops.forEach((s) => pin(s, i)); pin(d.bed, i, true); });
     mark(active);
   }
   function redraw() { if (ok) draw(); }
   function mark(i) {
-    active = i; const aan = i >= 0 && days[i] ? lijnen.get(days[i].r) : null, begin = i > 0 ? days[i-1].bed : i === 0 ? 'tashkent1' : null;
+    active = i; const aan = i >= 0 && days[i] ? lijnen.get(days[i].r) : null, begin = i > 0 ? days[i-1].bed : i === 0 ? 'tashkent2' : null;
     tubes.forEach((t) => { const on = i < 0 || t === aan; t.m.material.uniforms.c.value.set(on ? 0xffffff : 0xa9e2ec); t.m.renderOrder = on ? 5 : 3; t.door.renderOrder = 2; t.door.visible = on; });
     const namen = []; pins.forEach((p) => {
       p.open = i < 0 || p.i === i || (p.stay && p.id === begin) || (p.stay && days[i] && p.id === days[i].bed);
